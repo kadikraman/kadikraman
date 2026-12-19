@@ -1,24 +1,20 @@
-<!-- <a href="https://adventofclaude.com/"><img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/5031cb74-8f15-45a4-9126-567b2c1fe77a" /></a> -->
-
 ## Hi, I'm Kadi 👋
 
 Software Developer at [Expo](https://expo.dev/). I build things to help you build things with React Native! 💚
 
-🧑‍🎓 Looking to learn React Native? Here are my latest React Native courses at [Frontend Masters](https://frontendmasters.com/):
-- [Intro to React Native](https://frontendmasters.com/courses/react-native-v3/?utm_source=kraman&utm_medium=social&utm_campaign=react-native-v3)
-- [Intermediate React Native](https://frontendmasters.com/courses/intermediate-react-native-v2?utm_source=kraman&utm_medium=social&utm_campaign=intermediate-react-native-v2)
-
-If you're new to **Frontend Masters**, here's a [discount code](https://frontendmasters.com/teachers/kadi-kraman/?code=kraman&utm_source=kraman&utm_medium=social&utm_campaign=teacher_coupon) for **$10 off your first month**.
-
-The text-based course materials are available for everyone: [intro docs](https://kadikraman.github.io/react-native-v3-course/), [intermediate docs](https://kadikraman.github.io/intermediate-react-native-v2-course/).
-
-### 🛫 2026 conferences
-- 🇵🇱 [App.js](https://appjs.co/) (May 27-29) ✅
-- 🇳🇱 [React Summit](https://reactsummit.com/) (June 12) ✅
-- 🇺🇸 [Chain React](https://chainreactconf.com/) (July 30-31) ✅
-- 🇩🇪 [reactCon](https://www.nextappcon.com/reactcon) (Oct 7-8) ✅
+### 🛫 2027 conferences
+- 🇺🇸 [SquiggleConf](https://squiggleconf.com/) (May 7)
 
 <details>
+  <summary>🛫 2026 conferences</summary>
+  - 🇵🇱 [App.js](https://appjs.co/) (May 27-29)
+- 🇳🇱 [React Summit](https://reactsummit.com/) (June 12)
+- 🇺🇸 [Chain React](https://chainreactconf.com/) (July 30-31)
+- 🇩🇪 [reactCon](https://www.nextappcon.com/reactcon) (Oct 7-8)
+</details>
+  
+<details>
+  
   <summary>🛫 2025 conferences</summary>
 
 - 🇫🇷 [React Native Connection](https://reactnativeconnection.io/) (April 2)
